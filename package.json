@@ -1,0 +1,15 @@
+{
+  "name": "xeno-store",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Xeno Gaming Store - متجر ألعاب بباك إند كامل (Node.js بدون أي مكتبات خارجية)",
+  "engines": {
+    "node": ">=22.5.0"
+  },
+  "scripts": {
+    "start": "node --disable-warning=ExperimentalWarning server.js",
+    "backup": "node --disable-warning=ExperimentalWarning scripts/backup.js",
+    "test": "node --disable-warning=ExperimentalWarning scripts/smoke-test.js"
+  }
+}

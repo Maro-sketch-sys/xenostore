@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title data-i18n="m.title.track">تتبع الطلب | Xeno</title>
+<meta name="description" content="تتبع حالة طلبك" data-i18n-content="m.desc.track">
+<link rel="icon" href="/img/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/style.css">
+<script src="/js/i18n.js"></script>
+</head>
+<body data-page="track">
+<main>
+
+<div class="wrap">
+  <div class="page-head"><h1 data-i18n="track.h1">تتبع طلبك</h1><div class="muted" data-i18n="track.sub">اكتب رقم الطلب ورقم الموبايل اللي سجلت بيه</div></div>
+  <form class="panel" id="trackForm">
+    <div class="form-grid">
+      <div><label class="f" for="tNum" data-i18n="track.num">رقم الطلب</label><input class="field" id="tNum" placeholder="XN-260101-1234" required dir="ltr"></div>
+      <div><label class="f" for="tPhone" data-i18n="cart.phone">رقم الموبايل</label><input class="field" id="tPhone" type="tel" inputmode="numeric" required dir="ltr"></div>
+    </div>
+    <div class="msg err" id="trackErr" hidden role="alert"></div>
+    <button class="btn mt14" type="submit" data-i18n="track.btn">تتبع</button>
+  </form>
+  <div class="mt14" id="trackOut"></div>
+</div>
+</main>
+<script type="module" src="/js/app.js"></script>
+</body>
+</html>

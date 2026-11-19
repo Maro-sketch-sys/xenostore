@@ -1,0 +1,11 @@
+data/
+node_modules/
+.env
+public/img/uploads/*
+!public/img/uploads/.gitkeep
+
+start.bat
+admin-path.txt
+*.db
+*.db-wal
+*.db-shm

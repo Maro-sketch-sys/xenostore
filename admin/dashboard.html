@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>لوحة تحكم Xeno</title>
+<link rel="stylesheet" href="{{BASE}}/app.css">
+</head>
+<body>
+<div class="shell">
+  <aside>
+    <div class="logo">XENO <small>لوحة التحكم</small></div>
+    <nav id="tabs">
+      <button data-t="overview" class="on">نظرة عامة</button>
+      <button data-t="orders">الطلبات</button>
+      <button data-t="products">المنتجات</button>
+      <button data-t="pricing">التسعير</button>
+      <button data-t="coupons">الكوبونات</button>
+      <button data-t="customers">العملاء</button>
+      <button data-t="settings">الإعدادات</button>
+      <button data-t="security">الأمان</button>
+    </nav>
+    <button id="out" class="out" type="button">تسجيل خروج</button>
+  </aside>
+  <main id="view"></main>
+</div>
+<dialog id="dlg"><form id="pform"></form></dialog>
+<div id="toast" role="status"></div>
+<script src="{{BASE}}/app.js"></script>
+</body>
+</html>
