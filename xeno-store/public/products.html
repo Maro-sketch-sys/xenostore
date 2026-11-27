@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title data-i18n="m.title.products">المنتجات | Xeno</title>
+<meta name="description" content="تصفح كل منتجات الجيمنج في Xeno." data-i18n-content="m.desc.products">
+<link rel="icon" href="/img/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/style.css">
+<script src="/js/i18n.js"></script>
+</head>
+<body data-page="products">
+<main>
+<div class="wrap">
+  <div class="page-head"><h1 data-i18n="list.h1">المنتجات</h1><div class="muted" id="count"></div></div>
+  <div class="shop">
+    <aside class="side" id="side">
+      <h3 data-i18n="list.cats">الأقسام</h3><div class="cl" id="catList"></div>
+      <h3 data-i18n="list.price">السعر (ج.م)</h3>
+      <div class="pr"><input id="pmin" type="number" min="0" inputmode="numeric" placeholder="من" data-i18n-ph="list.from"><span>–</span><input id="pmax" type="number" min="0" inputmode="numeric" placeholder="إلى" data-i18n-ph="list.to"></div>
+      <label class="chk"><input type="checkbox" id="instock"><span data-i18n="list.instock">المتوفر فقط</span></label>
+      <button class="btn ghost sm mt14" id="resetF" type="button" data-i18n="list.reset">مسح الفلاتر</button>
+    </aside>
+    <div>
+      <div class="toolbar" role="search">
+        <input id="q" type="search" placeholder="ابحث باسم المنتج..." data-i18n-ph="list.q" aria-label="بحث" data-i18n-aria="aria.search">
+        <select id="sort" aria-label="الترتيب" data-i18n-aria="aria.sort"><option value="" data-i18n="sort.new">الأحدث</option><option value="price_asc" data-i18n="sort.asc">السعر: الأقل أولاً</option><option value="price_desc" data-i18n="sort.desc">السعر: الأعلى أولاً</option></select>
+        <button class="btn ghost filter-btn" id="fBtn" type="button" data-i18n="list.filters">الفلاتر</button>
+      </div>
+      <div class="grid" id="list"></div>
+    </div>
+  </div>
+</div>
+</main>
+<script type="module" src="/js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title data-i18n="m.title.login">تسجيل الدخول | Xeno</title>
+<meta name="description" content="سجّل دخولك أو أنشئ حساب جديد" data-i18n-content="m.desc.login">
+<link rel="icon" href="/img/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/style.css">
+<script src="/js/i18n.js"></script>
+</head>
+<body data-page="login">
+<main>
+
+<div class="auth panel">
+  <div class="tabs" role="tablist"><button type="button" data-t="login" class="on" data-i18n="login.login">تسجيل دخول</button><button type="button" data-t="reg" data-i18n="login.reg">حساب جديد</button></div>
+  <form id="fLogin" novalidate>
+    <div><label class="f" for="le" data-i18n="login.email">الإيميل</label><input class="field" id="le" name="email" type="email" autocomplete="email" required dir="ltr"></div>
+    <div><label class="f" for="lp" data-i18n="login.password">كلمة المرور</label><input class="field" id="lp" name="password" type="password" autocomplete="current-password" required dir="ltr"></div>
+    <div class="msg err" id="errLogin" hidden role="alert"></div>
+    <button class="btn block" type="submit" data-i18n="login.btn">دخول</button>
+  </form>
+  <form id="fReg" hidden novalidate>
+    <div><label class="f" for="rn" data-i18n="reg.name">الاسم</label><input class="field" id="rn" name="name" autocomplete="name" required maxlength="60"></div>
+    <div><label class="f" for="re" data-i18n="login.email">الإيميل</label><input class="field" id="re" name="email" type="email" autocomplete="email" required dir="ltr"></div>
+    <div><label class="f" for="rp" data-i18n="cart.phone">رقم الموبايل</label><input class="field" id="rp" name="phone" type="tel" inputmode="numeric" placeholder="01012345678" autocomplete="tel" required dir="ltr"></div>
+    <div><label class="f" for="rw" data-i18n="reg.password">كلمة المرور (8 حروف على الأقل، حروف وأرقام)</label><input class="field" id="rw" name="password" type="password" autocomplete="new-password" required dir="ltr"></div>
+    <div class="msg err" id="errReg" hidden role="alert"></div>
+    <button class="btn block" type="submit" data-i18n="reg.btn">إنشاء الحساب</button>
+  </form>
+</div>
+</main>
+<script type="module" src="/js/app.js"></script>
+</body>
+</html>
