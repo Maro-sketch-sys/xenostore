@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title data-i18n="m.title.cart">السلة | Xeno</title>
+<meta name="description" content="سلة المشتريات وإتمام الطلب" data-i18n-content="m.desc.cart">
+<link rel="icon" href="img/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<script src="js/i18n.js"></script>
+</head>
+<body data-page="cart">
+<main>
+
+<div class="wrap">
+  <div class="page-head"><h1 data-i18n="cart.h1">السلة</h1></div>
+  <div class="cart-layout">
+    <div id="cartBox"></div>
+    <form class="panel" id="checkout" hidden>
+      <h2 data-i18n="cart.deliver">بيانات التوصيل</h2>
+      <div class="form-grid">
+        <div class="full"><label class="f" for="cName" data-i18n="cart.name">الاسم بالكامل</label><input class="field" id="cName" required minlength="3" maxlength="80" autocomplete="name"></div>
+        <div><label class="f" for="cPhone" data-i18n="cart.phone">رقم الموبايل</label><input class="field" id="cPhone" type="tel" required inputmode="numeric" placeholder="01012345678" autocomplete="tel" dir="ltr"></div>
+        <div><label class="f" for="cEmail" data-i18n="cart.email">الإيميل (اختياري)</label><input class="field" id="cEmail" type="email" autocomplete="email" dir="ltr"></div>
+        <div class="full"><label class="f" for="gov" data-i18n="cart.gov">المحافظة</label><select class="field" id="gov" required></select></div>
+        <div class="full"><label class="f" for="cAddr" data-i18n="cart.addr">العنوان بالتفصيل</label><textarea class="field" id="cAddr" required minlength="10" maxlength="300" placeholder="الشارع، المنطقة، رقم العمارة والشقة" data-i18n-ph="cart.addr.ph"></textarea></div>
+        <div class="full"><label class="f" for="cNotes" data-i18n="cart.notes">ملاحظات (اختياري)</label><input class="field" id="cNotes" maxlength="300"></div>
+      </div>
+      <h2 class="mt14" data-i18n="cart.payment">طريقة الدفع</h2>
+      <div class="payopts" id="payOpts"></div>
+      <div class="coupon">
+        <label class="f" for="cCoupon" data-i18n="cart.coupon">كود الخصم (اختياري)</label>
+        <div class="coupon-row"><input class="field" id="cCoupon" maxlength="20" autocomplete="off" dir="ltr" autocapitalize="characters" spellcheck="false"><button class="btn ghost" id="applyCoupon" type="button" data-i18n="cart.apply">تطبيق</button></div>
+        <div class="msg" id="couponMsg" hidden role="status"></div>
+      </div>
+      <div class="sum"><span class="muted" data-i18n="cart.sub">المنتجات</span><span id="sumSub"></span></div>
+      <div class="sum disc" id="discRow" hidden><span class="muted" data-i18n="cart.discount">الخصم</span><span id="sumDisc"></span></div>
+      <div class="sum"><span class="muted" data-i18n="cart.shipping">الشحن</span><span id="sumShip"></span></div>
+      <div class="sum total"><span data-i18n="cart.total">الإجمالي</span><span id="sumTotal"></span></div>
+      <div class="msg err" id="stockWarn" hidden role="alert"></div>
+      <div class="msg err" id="orderErr" hidden role="alert"></div>
+      <button class="btn block mt14" id="placeBtn" type="submit" data-i18n="cart.place">تأكيد الطلب</button>
+      <p class="note" data-i18n="cart.note">بعد تأكيد الطلب هتظهرلك بيانات التحويل. الطلب بيتجهز ويتشحن بعد ما نستلم الدفع.</p>
+    </form>
+  </div>
+</div>
+</main>
+<script src="data.js"></script>
+<script src="site-config.js"></script>
+<script src="js/static-api.js"></script>
+<script type="module" src="js/app.js"></script>
+</body>
+</html>
